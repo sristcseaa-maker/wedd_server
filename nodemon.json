@@ -1,0 +1,6 @@
+{
+  "watch": ["api", "server.js", ".env"],
+  "ext": "js,mjs,json",
+  "exec": "node --env-file=.env",
+  "delay": 300
+}
